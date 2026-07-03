@@ -34,3 +34,4 @@ fue previamente procesada para eliminar "stopwords". El valor asociado a las pal
 encadena objetos tipo "Nodo post", almacenando las referencias directas a los identificadores (palabras) de los post que contienen
 dicha palabra
 
+# Datos
